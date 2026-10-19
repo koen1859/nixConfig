@@ -1,0 +1,40 @@
+{
+  flake.homeModules.programming = {pkgs, ...}: let
+    rPackages = with pkgs.rPackages; [
+      readxl
+      rmarkdown
+      stringi
+      stringr
+      survival
+      xtable
+      ggplot2
+      quarto
+      dplyr
+      tidyverse
+    ];
+  in {
+    home.packages = with pkgs; [
+      (python314.withPackages (ps:
+        with ps; [
+          ipython
+
+          polars
+          pandas
+          requests
+          geopandas
+          shapely
+          matplotlib
+          numpy
+          ruff
+          ty
+        ]))
+      (rWrapper.override {
+        packages = rPackages;
+      })
+      direnv
+      quarto
+      gcc
+    ];
+    programs.java.enable = true;
+  };
+}
