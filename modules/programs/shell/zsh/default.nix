@@ -47,10 +47,10 @@
       shellAliases = {
         ls = "${pkgs.eza}/bin/eza --icons";
         lt = "${pkgs.eza}/bin/eza --icons -TL 2";
-        cd = "${pkgs.zoxide}/bin/z";
+        cd = "z";
         ff = "${pkgs.fzf}/bin/fzf";
         grep = "grep --color=auto";
-        ".." = "${pkgs.zoxide}/bin/z ..";
+        ".." = "z ..";
         gd = "${pkgs.git}/bin/git diff";
         ns = "${pkgs.nix-search-tv}/bin/nix-search-tv print | ${pkgs.fzf}/bin/fzf --preview '${pkgs.nix-search-tv}/bin/nix-search-tv preview {}' --scheme history";
       };

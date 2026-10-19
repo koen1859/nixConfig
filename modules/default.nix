@@ -26,6 +26,7 @@
           mango
           theme
           nix
+          localsend
 
           # Home-manager
           inputs.home-manager.nixosModules.home-manager
@@ -91,6 +92,7 @@
           mango
           theme
           nix
+          localsend
 
           # Home-manager
           inputs.home-manager.nixosModules.home-manager

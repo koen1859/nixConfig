@@ -1,4 +1,4 @@
-{...}: {
+{
   flake.nixosModules.laptopHardware = {
     config,
     lib,
@@ -37,5 +37,8 @@
 
     networking.hostName = "nixlaptop";
     system.stateVersion = "24.11";
+
+    time.timeZone = "Europe/Amsterdam";
+    i18n.defaultLocale = "en_US.UTF-8";
   };
 }

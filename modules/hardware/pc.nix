@@ -1,8 +1,7 @@
-{...}: {
+{
   flake.nixosModules.pcHardware = {
     config,
     lib,
-    pkgs,
     modulesPath,
     ...
   }: {
@@ -45,5 +44,8 @@
 
     networking.hostName = "nixpc";
     system.stateVersion = "24.11";
+
+    time.timeZone = "Europe/Amsterdam";
+    i18n.defaultLocale = "en_US.UTF-8";
   };
 }

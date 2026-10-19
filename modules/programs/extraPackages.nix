@@ -19,6 +19,9 @@
       # Better LaTeX in Rust
       typst
 
+      # Graphical file manager
+      thunar
+
       # Office suite
       libreoffice
 
@@ -52,6 +55,7 @@
       fd.enable = true;
       ripgrep.enable = true;
       fzf.enable = true;
+      yazi.enable = true;
     };
 
     nixpkgs.config.permittedInsecurePackages = ["electron-41.9.1"];
