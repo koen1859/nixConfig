@@ -27,6 +27,7 @@
           theme
           nix
           localsend
+          virtualisation
 
           # Home-manager
           inputs.home-manager.nixosModules.home-manager
@@ -93,6 +94,7 @@
           theme
           nix
           localsend
+          virtualisation
 
           # Home-manager
           inputs.home-manager.nixosModules.home-manager
