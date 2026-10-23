@@ -49,6 +49,7 @@
 
       # Movies/series/tv
       inputs.custom-packages.packages.${pkgs.stdenv.hostPlatform.system}.nuvio
+      inputs.custom-packages.packages.${pkgs.stdenv.hostPlatform.system}.bitchord
     ];
 
     programs = {
