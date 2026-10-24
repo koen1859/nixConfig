@@ -4,6 +4,9 @@
     pkgs,
     ...
   }: {
+    home.sessionVariables = {
+      EDITOR = "nvim";
+    };
     home.packages = [
       (inputs.nvf.lib.neovimConfiguration {
         inherit pkgs;
