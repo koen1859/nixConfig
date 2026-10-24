@@ -5,8 +5,8 @@
     ./_debugger.nix
     ./_lualine.nix
     ./_misc.nix
+    ./_mini_files.nix
     ./_notify.nix
-    ./_oil.nix
     ./_startify.nix
     ./_telescope.nix
     ./_toggleterm.nix

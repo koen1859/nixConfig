@@ -7,7 +7,7 @@
     enable = true;
     formatOnSave = true;
     trouble.enable = true;
-    lspkind.enable = true;
+    # lspkind.enable = true;
     lspSignature.enable = true;
     servers = {
       ltex_ls = {

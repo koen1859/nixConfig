@@ -142,7 +142,7 @@
         desc = "Clear Search Higlights";
       }
       {
-        key = "<C-w>";
+        key = "<C-q>";
         mode = ["n"];
         action = ":bdelete<CR>";
         desc = "Close Current Buffer";
@@ -236,18 +236,6 @@
         key = "<C-4>";
         action = "<cmd>lua require'harpoon':list():select(4)<CR>";
         desc = "Open Fourth Harpoon Buffer";
-      }
-      {
-        mode = "n";
-        key = "<leader><Tab>";
-        action = "<cmd>lua require'harpoon':list():next()<CR>";
-        desc = "Next Harpoon Buffer";
-      }
-      {
-        mode = "n";
-        key = "<leader><S-Tab>";
-        action = "<cmd>lua require'harpoon':list():prev()<CR>";
-        desc = "Previous Harpoon Buffer";
       }
       {
         key = "gd";
