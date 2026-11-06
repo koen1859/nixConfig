@@ -1,4 +1,4 @@
-{...}: {
+{
   flake.nixosModules.bootloader = {pkgs, ...}: {
     boot = {
       loader = {

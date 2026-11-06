@@ -35,6 +35,12 @@
     nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
     hardware.cpu.intel.updateMicrocode = lib.mkDefault config.hardware.enableRedistributableFirmware;
 
+    boot.loader.limine.extraEntries = ''
+      /Gentoo
+        protocol: efi
+        path: boot():/EFI/Linux/gentoo-6.18.57-gentoo-dist-bin.efi
+    '';
+
     networking.hostName = "nixlaptop";
     system.stateVersion = "24.11";
 
