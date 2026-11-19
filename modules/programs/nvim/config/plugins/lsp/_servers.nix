@@ -12,7 +12,7 @@
     servers = {
       ltex_ls = {
         enable = true;
-        cmd = [(lib.getExe pkgs.ltex-ls)];
+        cmd = [(lib.getExe pkgs.ltex-ls-plus)];
         filetypes = ["tex"];
       };
       texlab = {
@@ -81,6 +81,11 @@
         enable = true;
         cmd = [(lib.getExe pkgs.rust-analyzer)];
         filetypes = ["rust" "rs"];
+      };
+      matlab-language-server = {
+        enable = true;
+        cmd = [(lib.getExe pkgs.matlab-language-server) "--stdio"];
+        filetypes = ["matlab" "m" "mod"];
       };
     };
   };

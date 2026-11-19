@@ -27,6 +27,7 @@
       scss
       yaml
       zsh
+      matlab
     ];
   };
 }

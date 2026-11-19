@@ -9,9 +9,12 @@
       tree
       libnotify
       timg
-      herdr
       brightnessctl
       # ventoy
+
+      # Terminal multiplexer
+      herdr
+      herdr-desktop
 
       # Utilities
       wl-clipboard
@@ -46,10 +49,6 @@
 
       # My own image viewer
       inputs.iv.packages.${pkgs.stdenv.hostPlatform.system}.iv
-
-      # Movies/series/tv
-      inputs.custom-packages.packages.${pkgs.stdenv.hostPlatform.system}.nuvio
-      inputs.custom-packages.packages.${pkgs.stdenv.hostPlatform.system}.bitchord
     ];
 
     programs = {

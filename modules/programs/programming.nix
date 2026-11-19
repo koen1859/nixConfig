@@ -34,6 +34,7 @@
       direnv
       quarto
       gcc
+      gnumake
     ];
     programs.java.enable = true;
   };

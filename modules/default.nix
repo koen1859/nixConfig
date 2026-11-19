@@ -28,6 +28,7 @@
           nix
           localsend
           virtualisation
+          distrobox
 
           # Home-manager
           inputs.home-manager.nixosModules.home-manager
@@ -62,6 +63,7 @@
                   neovim
                   spicetify
                   nh
+                  distrobox
                 ];
                 home.stateVersion = "24.11";
               };
@@ -95,6 +97,7 @@
           nix
           localsend
           virtualisation
+          distrobox
 
           # Home-manager
           inputs.home-manager.nixosModules.home-manager
@@ -129,6 +132,7 @@
                   neovim
                   spicetify
                   nh
+                  distrobox
                 ];
                 home.stateVersion = "24.11";
               };

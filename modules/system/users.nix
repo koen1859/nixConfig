@@ -5,7 +5,7 @@
         koenstevens = {
           isNormalUser = true;
           initialPassword = "password";
-          extraGroups = ["root" "wheel" "networkmanager"];
+          extraGroups = ["root" "wheel" "networkmanager" "docker"];
         };
       };
     };

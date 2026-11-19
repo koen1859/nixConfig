@@ -50,12 +50,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # For applications not in Nixpkgs
-    custom-packages = {
-      url = "github:Rishabh5321/custom-packages-flake";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     # My own Image Viewer
     iv = {
       url = "github:koen1859/iv";

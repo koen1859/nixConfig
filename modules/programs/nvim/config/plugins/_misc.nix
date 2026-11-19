@@ -1,21 +1,21 @@
 {pkgs, ...}: let
-  pandoc = pkgs.stdenv.mkDerivation {
-    pname = "pandoc";
-    version = "3.11";
-    src = pkgs.fetchurl {
-      url = "https://github.com/jgm/pandoc/releases/download/3.11/pandoc-3.11-linux-amd64.tar.gz";
-      hash = "sha256-N+2zu89yL5IaAJlBv1h04uDAkmMibJtKLZgHiMsGKrY=";
-    };
-    sourceRoot = "pandoc-3.11";
-    installPhase = ''
-      mkdir -p $out/bin
-      cp bin/pandoc $out/bin
-    '';
-    meta.mainProgram = "pandoc";
-  };
-  quarto = pkgs.quarto.override {
-    inherit pandoc;
-  };
+  # pandoc = pkgs.stdenv.mkDerivation {
+  #   pname = "pandoc";
+  #   version = "3.11";
+  #   src = pkgs.fetchurl {
+  #     url = "https://github.com/jgm/pandoc/releases/download/3.11/pandoc-3.11-linux-amd64.tar.gz";
+  #     hash = "sha256-N+2zu89yL5IaAJlBv1h04uDAkmMibJtKLZgHiMsGKrY=";
+  #   };
+  #   sourceRoot = "pandoc-3.11";
+  #   installPhase = ''
+  #     mkdir -p $out/bin
+  #     cp bin/pandoc $out/bin
+  #   '';
+  #   meta.mainProgram = "pandoc";
+  # };
+  # quarto = pkgs.quarto.override {
+  #   inherit pandoc;
+  # };
 in {
   vim = {
     autopairs.nvim-autopairs.enable = true;
@@ -85,9 +85,9 @@ in {
       quarto
       lazygit
     ];
-    luaConfigRC.quarto-env = ''
-      vim.env.PATH = "${quarto}/bin:" .. vim.env.PATH
-    '';
+    # luaConfigRC.quarto-env = ''
+    #   vim.env.PATH = "${quarto}/bin:" .. vim.env.PATH
+    # '';
     extraPlugins = {
       compiler = {
         package = pkgs.vimPlugins.compiler-nvim;
