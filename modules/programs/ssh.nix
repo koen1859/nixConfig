@@ -4,6 +4,11 @@
       enable = true;
       enableDefaultConfig = false;
       settings = {
+        "router" = {
+          hostname = "192.168.1.1";
+          user = "root";
+          identityFile = "${config.sops.secrets.ssh_private_key.path}";
+        };
         "github.com" = {
           user = "git";
           identityFile = "${config.sops.secrets.ssh_private_key.path}";
@@ -25,12 +30,6 @@
         "habrok" = {
           hostname = " interactive1.hb.hpc.rug.nl";
           user = "s5302137";
-          identityFile = "${config.sops.secrets.ssh_private_key.path}";
-        };
-        "nixpc" = {
-          hostname = "83.82.23.172";
-          user = "koenstevens";
-          port = 2222;
           identityFile = "${config.sops.secrets.ssh_private_key.path}";
         };
       };
