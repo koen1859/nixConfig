@@ -72,8 +72,7 @@
       };
       autoEnable = true;
       targets = {
-        noctalia-shell.enable = false;
-        waybar.enable = false;
+        noctalia.enable = false;
         spicetify.enable = false;
         firefox = {
           profileNames = ["default"];
