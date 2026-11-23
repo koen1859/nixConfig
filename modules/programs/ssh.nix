@@ -5,7 +5,7 @@
       enableDefaultConfig = false;
       settings = {
         "router" = {
-          hostname = "192.168.1.1";
+          hostname = "212.204.165.166";
           user = "root";
           identityFile = "${config.sops.secrets.ssh_private_key.path}";
         };
@@ -14,16 +14,6 @@
           identityFile = "${config.sops.secrets.ssh_private_key.path}";
         };
         "gitlab.com" = {
-          user = "git";
-          identityFile = "${config.sops.secrets.ssh_private_key.path}";
-        };
-        "rpi5" = {
-          hostname = "83.82.23.172";
-          user = "koenstevens";
-          identityFile = "${config.sops.secrets.ssh_private_key.path}";
-        };
-        "git_rpi5" = {
-          hostname = "83.82.23.172";
           user = "git";
           identityFile = "${config.sops.secrets.ssh_private_key.path}";
         };
