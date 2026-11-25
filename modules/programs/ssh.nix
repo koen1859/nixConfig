@@ -5,7 +5,7 @@
       enableDefaultConfig = false;
       settings = {
         "router" = {
-          hostname = "212.204.165.166";
+          hostname = "192.168.1.1";
           user = "root";
           identityFile = "${config.sops.secrets.ssh_private_key.path}";
         };
