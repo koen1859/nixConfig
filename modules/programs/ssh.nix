@@ -9,6 +9,11 @@
           user = "root";
           identityFile = "${config.sops.secrets.ssh_private_key.path}";
         };
+        "gitserver" = {
+          hostname = "192.168.1.1";
+          user = "git";
+          identityFile = "${config.sops.secrets.ssh_private_key.path}";
+        };
         "github.com" = {
           user = "git";
           identityFile = "${config.sops.secrets.ssh_private_key.path}";

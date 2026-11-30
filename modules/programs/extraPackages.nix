@@ -11,6 +11,7 @@
       timg
       brightnessctl
       # ventoy
+      speedtest-cli
 
       # Terminal multiplexer
       herdr

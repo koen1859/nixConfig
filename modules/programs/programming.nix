@@ -27,6 +27,7 @@
           numpy
           ruff
           ty
+          scikit-learn
         ]))
       (rWrapper.override {
         packages = rPackages;

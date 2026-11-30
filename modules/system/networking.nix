@@ -6,7 +6,10 @@
 
     networking = {
       # WiFi
-      networkmanager.enable = true;
+      networkmanager = {
+        enable = true;
+        wifi.powersave = false;
+      };
       wireless.enable = true;
 
       # VPN

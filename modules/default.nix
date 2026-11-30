@@ -29,6 +29,7 @@
           localsend
           virtualisation
           distrobox
+          printing
 
           # Home-manager
           inputs.home-manager.nixosModules.home-manager
@@ -98,6 +99,7 @@
           localsend
           virtualisation
           distrobox
+          printing
 
           # Home-manager
           inputs.home-manager.nixosModules.home-manager
