@@ -45,8 +45,8 @@
       '';
 
       shellAliases = {
-        ls = "${pkgs.eza}/bin/eza --icons";
-        lt = "${pkgs.eza}/bin/eza --icons -TL 2";
+        ls = "${pkgs.eza}/bin/eza --icons auto";
+        lt = "${pkgs.eza}/bin/eza --icons auto -TL 2";
         cd = "z";
         ff = "${pkgs.fzf}/bin/fzf";
         grep = "grep --color=auto";
